@@ -1,0 +1,430 @@
+{
+    "version":  "2026.11.27.094028",
+    "files":  [
+                  {
+                      "path":  "acaddoc.lsp",
+                      "sha256":  "426a022c21008fd983c04a258669e8de285a1b2452d6045cdfbd59b15fb7cf39",
+                      "size":  1509
+                  },
+                  {
+                      "path":  "Icons/ALIGNBEAM_16.png",
+                      "sha256":  "a65846b9c41deae269349f3b33ba67b147b8a2484846b52bd53d03a57140673d",
+                      "size":  134
+                  },
+                  {
+                      "path":  "Icons/ALIGNBEAM_32.png",
+                      "sha256":  "4fca0d36ef5d7a121d140dcc4da39a386abf70a14e086b30464d7ddad35ce070",
+                      "size":  172
+                  },
+                  {
+                      "path":  "Icons/CAA_16.png",
+                      "sha256":  "b50152442ae2441c260d8934017dbc21fac3b6c51da80fe3750cacdcede529eb",
+                      "size":  183
+                  },
+                  {
+                      "path":  "Icons/CAA_32.png",
+                      "sha256":  "2ad98f1e536d25c0fa60209b17abb566df4f385a76000dfe5a0e9a7db57c9e7c",
+                      "size":  273
+                  },
+                  {
+                      "path":  "Icons/CATTO_16.png",
+                      "sha256":  "bd4ef0371ea78d9d72acaee9f8d89b8d504dd672cf24f3b74e9d686a45508096",
+                      "size":  138
+                  },
+                  {
+                      "path":  "Icons/CATTO_32.png",
+                      "sha256":  "ba23a3825dd92f1ee1e5494372166861b8d71dfcd672ae5a8ebfcce408acd3f6",
+                      "size":  162
+                  },
+                  {
+                      "path":  "Icons/DBOLT_16.png",
+                      "sha256":  "f28177f4ad9be809bdcd26edc408015cccc020f0725ced1f65faecd84d193b66",
+                      "size":  243
+                  },
+                  {
+                      "path":  "Icons/DBOLT_32.png",
+                      "sha256":  "278b1b14a1906e6cc9da4846a89564f33638f7aca185e0ddd652276a1ca08e93",
+                      "size":  374
+                  },
+                  {
+                      "path":  "Icons/DBREAK_16.png",
+                      "sha256":  "4dbec0fea22056ddb008e3d28755362a7907097c4a18e3baf92b5a4ef7a8cc5d",
+                      "size":  295
+                  },
+                  {
+                      "path":  "Icons/DBREAK_32.png",
+                      "sha256":  "73cd5cd23ee8db2ad12ab280e464f666c741893f8d6a88e0d53b72a56d5f2cf0",
+                      "size":  484
+                  },
+                  {
+                      "path":  "Icons/DCALLOUT_16.png",
+                      "sha256":  "b7f118dfe76e6b662762a5d79bf9b7c544b1143f8b2686fe08d7f2f9bb7e7de3",
+                      "size":  346
+                  },
+                  {
+                      "path":  "Icons/DCALLOUT_32.png",
+                      "sha256":  "73ed2cd1cce02e3fb927b3539cf1d0de2a32f9d1a82937312aca3158efa94006",
+                      "size":  613
+                  },
+                  {
+                      "path":  "Icons/DETAIL_16.png",
+                      "sha256":  "b95a9304561882c1c02ede7a02578cf7f164eab11abe5e3d1ddde9e20d705e1e",
+                      "size":  376
+                  },
+                  {
+                      "path":  "Icons/DETAIL_32.png",
+                      "sha256":  "7a460ee8e85f234b32a51c446d72786e2369d7a6578cc9a1135326023dbd5588",
+                      "size":  641
+                  },
+                  {
+                      "path":  "Icons/DFASTENER_16.png",
+                      "sha256":  "a8e379181ed598f093b87e0e66991efc3ab2303ef045479bf31c8a1ebd7f35c3",
+                      "size":  360
+                  },
+                  {
+                      "path":  "Icons/DFASTENER_32.png",
+                      "sha256":  "6b2273f28f343086f415af940725ff9258b3f3799bf81182a863e9e0a094c7f9",
+                      "size":  421
+                  },
+                  {
+                      "path":  "Icons/DJOIST_16.png",
+                      "sha256":  "ca0032d728e5cbd4a51d700f2bbf13a22d782b8eb3b9bb5e9f6ca31c2777621f",
+                      "size":  194
+                  },
+                  {
+                      "path":  "Icons/DJOIST_32.png",
+                      "sha256":  "85ecad90d2b4decd81f9da026f696a718a339bdbe0b11262f82aa0a34ef90734",
+                      "size":  276
+                  },
+                  {
+                      "path":  "Icons/DKEYNOTE_16.png",
+                      "sha256":  "2f028f8475781a9724785208ac46cd891fd563ebeee858415415c04f468eab77",
+                      "size":  371
+                  },
+                  {
+                      "path":  "Icons/DKEYNOTE_32.png",
+                      "sha256":  "d2796ec031509d55dd93cb6c18ecff243449bbd21f580c67490b83eac0490b81",
+                      "size":  659
+                  },
+                  {
+                      "path":  "Icons/DNAIL_16.png",
+                      "sha256":  "2ed3069434ce0c3f480f624c69149dbd7f464e928c35891b0485a22b3857d629",
+                      "size":  185
+                  },
+                  {
+                      "path":  "Icons/DNAIL_32.png",
+                      "sha256":  "8c1b64bee49e450d60f65115fc7c8f367e92b411a7e942b0d4830a47fbbb6bc0",
+                      "size":  261
+                  },
+                  {
+                      "path":  "Icons/DNOTE_16.png",
+                      "sha256":  "8076b69f83f7ef05e09fd1b150e9379ca87983fb36565e5368efb744e0b665bf",
+                      "size":  199
+                  },
+                  {
+                      "path":  "Icons/DNOTE_32.png",
+                      "sha256":  "eab2a9b7ce3dcbd9fc15337483e2fdc0db40ad133fc36a6da5589f5f965d71eb",
+                      "size":  293
+                  },
+                  {
+                      "path":  "Icons/DSCREW_16.png",
+                      "sha256":  "3b0c69eb0d7bc8fbbd934dec0dd6281d5983fb50d28c3d9e3bd64a655a800758",
+                      "size":  268
+                  },
+                  {
+                      "path":  "Icons/DSCREW_32.png",
+                      "sha256":  "cb0a7f0889b887a0d917e864af4b36c0a6f57202b8433786990c75a7f871843f",
+                      "size":  350
+                  },
+                  {
+                      "path":  "Icons/DSHEATH_16.png",
+                      "sha256":  "8aee66f9a4942ed36d12b0d9e527091a26def82e52439f91141cc7bb5aa6d28d",
+                      "size":  202
+                  },
+                  {
+                      "path":  "Icons/DSHEATH_32.png",
+                      "sha256":  "179239f973d58f77067019df114a52a1b21d9fa73ea9eb652e170ae9705f18ad",
+                      "size":  254
+                  },
+                  {
+                      "path":  "Icons/DSIMPSON_16.png",
+                      "sha256":  "ebdff0b5b46f73f5ffe42f3391e0d86d84556ee56cdc06d9d66a6c78230199d5",
+                      "size":  277
+                  },
+                  {
+                      "path":  "Icons/DSIMPSON_32.png",
+                      "sha256":  "5fa5fcde28465a3f86a75229c5feaf139dc8f3c5ba5bfefeb7db6bd2671cffce",
+                      "size":  326
+                  },
+                  {
+                      "path":  "Icons/DSTEEL_16.png",
+                      "sha256":  "af885c5ceaad9ab629b25eef965f3536de4fa3c9e8b36517ce42887deab3ea91",
+                      "size":  161
+                  },
+                  {
+                      "path":  "Icons/DSTEEL_32.png",
+                      "sha256":  "1ce3a2d99988166bdd038b9ba697a0a18dee6e0d50ea22ceda6d958cc9340de1",
+                      "size":  247
+                  },
+                  {
+                      "path":  "Icons/DSTUD_16.png",
+                      "sha256":  "caf6f2dcc27c13283cbd1a45c46e20f7c7eadec300594006caaf7aebb2eea83c",
+                      "size":  226
+                  },
+                  {
+                      "path":  "Icons/DSTUD_32.png",
+                      "sha256":  "372ed821411535317ce7dc57805dd6d86109d0140ad8f5a1041f3f8768fc921e",
+                      "size":  327
+                  },
+                  {
+                      "path":  "Icons/DTRUSS_16.png",
+                      "sha256":  "86da5cc27f11f22d29fccf2645e58c7edb705f8b23fa8a881656c1ff22d49ef1",
+                      "size":  358
+                  },
+                  {
+                      "path":  "Icons/DTRUSS_32.png",
+                      "sha256":  "df621e28bbfbf43fdecf9ac064aefd560cd7f9516b87496b0e9c926bf8341b6a",
+                      "size":  667
+                  },
+                  {
+                      "path":  "Icons/DWELD_16.png",
+                      "sha256":  "d71d0a6d7d9217bc6016052a0f625b21496abaeb23b9038a75d1ce42a5443a5b",
+                      "size":  265
+                  },
+                  {
+                      "path":  "Icons/DWELD_32.png",
+                      "sha256":  "75fe457a01805f878cadef460a7c8425d42d751726231c05b8fd5df0905e46f4",
+                      "size":  514
+                  },
+                  {
+                      "path":  "Icons/DWOOD_16.png",
+                      "sha256":  "586187a9f6aa63acd2578c613279c42aff585a3e9073b3bd1020816e02d6f363",
+                      "size":  377
+                  },
+                  {
+                      "path":  "Icons/DWOOD_32.png",
+                      "sha256":  "658c35d232c2564256d894316eea728eb7572216d821818c5dfbe76c779b7201",
+                      "size":  585
+                  },
+                  {
+                      "path":  "Icons/FOOTING_16.png",
+                      "sha256":  "dd1e5a1767933c3b6b79bec31c659e36a2fe4ff7abd3fa0fa8b8f077f97041e4",
+                      "size":  141
+                  },
+                  {
+                      "path":  "Icons/FOOTING_32.png",
+                      "sha256":  "334140dfba129e2a7663d38495456f3738f64277d02babce4b94bec619d2b807",
+                      "size":  172
+                  },
+                  {
+                      "path":  "Icons/FRAME_16.png",
+                      "sha256":  "cf65aa3dfd3d877fc22168f406dd09ec011657ab1fe7317d491155fe6a6dfeed",
+                      "size":  131
+                  },
+                  {
+                      "path":  "Icons/FRAME_32.png",
+                      "sha256":  "a46a1d052d130fc3e7e429a4ef2814f45ef1fe71a9435870e08091961097050f",
+                      "size":  175
+                  },
+                  {
+                      "path":  "Icons/GES_DETAIL_16.png",
+                      "sha256":  "b95a9304561882c1c02ede7a02578cf7f164eab11abe5e3d1ddde9e20d705e1e",
+                      "size":  376
+                  },
+                  {
+                      "path":  "Icons/GES_DETAIL_32.png",
+                      "sha256":  "7a460ee8e85f234b32a51c446d72786e2369d7a6578cc9a1135326023dbd5588",
+                      "size":  641
+                  },
+                  {
+                      "path":  "Icons/MATCHLINE_16.png",
+                      "sha256":  "d560a82a4673f6b95c56d80f515f89c3766bab052878c0cb4f2c01d5fbf8b6a9",
+                      "size":  112
+                  },
+                  {
+                      "path":  "Icons/MATCHLINE_32.png",
+                      "sha256":  "8ba74f27b2b2bb4a04155256c548f8a4b0c466c561256379145365054a25b65c",
+                      "size":  138
+                  },
+                  {
+                      "path":  "Icons/NOTEELEV_16.png",
+                      "sha256":  "0bedd61fdd0cbf1f89a24052b63f0381184268b98c03d2c64d88b40730ddee7c",
+                      "size":  171
+                  },
+                  {
+                      "path":  "Icons/NOTEELEV_32.png",
+                      "sha256":  "6e755dd8049875259bdbea71c6c6a2b3835734e4ffb29816b3f5753b49e8260e",
+                      "size":  252
+                  },
+                  {
+                      "path":  "Icons/NOTEOPT_16.png",
+                      "sha256":  "4d303d84ad0c71e65b5a53c680eac2a75f7b657356ef79c7cf013abed9252cf4",
+                      "size":  144
+                  },
+                  {
+                      "path":  "Icons/NOTEOPT_32.png",
+                      "sha256":  "f49cf1b6dee2fb68f5fd32d202514e956c8f8b6acd20837d7c05ebf10947fa88",
+                      "size":  184
+                  },
+                  {
+                      "path":  "Icons/NOTETEXT_16.png",
+                      "sha256":  "47038a3b7a65a3e7db8561c4c1c4cfe7c4d44209c459435fda8ec25686fcbe2b",
+                      "size":  143
+                  },
+                  {
+                      "path":  "Icons/NOTETEXT_32.png",
+                      "sha256":  "7a42c7aa4e576c40a748b8ce9a75cea409e3534baf4999da41e3215cb5d0c555",
+                      "size":  197
+                  },
+                  {
+                      "path":  "Icons/PTSLAB_16.png",
+                      "sha256":  "2a6b36e5c571b389f9e11c1aba0e8a0d30af28347e5e2351bb63aaefae5fe568",
+                      "size":  152
+                  },
+                  {
+                      "path":  "Icons/PTSLAB_32.png",
+                      "sha256":  "20ebbd3f4121999f55de0a138185d35ebfa73b5c75e3219c61ff1daac8fc71c1",
+                      "size":  233
+                  },
+                  {
+                      "path":  "Icons/REBAR1_16.png",
+                      "sha256":  "ff72290962a74f933f45b1ff85a39b30b57222dd45db1b12959402fab277fdb3",
+                      "size":  146
+                  },
+                  {
+                      "path":  "Icons/REBAR1_32.png",
+                      "sha256":  "efbc6c1268b196e414eab392fa298ac88d7a908ac37dfff9be2424d8278d0e7f",
+                      "size":  206
+                  },
+                  {
+                      "path":  "Icons/REBAR2_16.png",
+                      "sha256":  "e83a7c401d8c899a83b52d13be047778f0ee672a8fe5efd69f69c3a3e95b4939",
+                      "size":  112
+                  },
+                  {
+                      "path":  "Icons/REBAR2_32.png",
+                      "sha256":  "3113f27ae519ef57f71d0b09f51f1135c658342765c49c9b950f5e5d4ef72ab2",
+                      "size":  155
+                  },
+                  {
+                      "path":  "Icons/RTW_16.png",
+                      "sha256":  "463b84ab0acf3bce3c5830e914a8709cee8e7922ff8202f268bf1258a59536ac",
+                      "size":  323
+                  },
+                  {
+                      "path":  "Icons/RTW_32.png",
+                      "sha256":  "ab10b5801750713362e566fafc6e60744db46f3ce86f178da7bedc38dae24201",
+                      "size":  442
+                  },
+                  {
+                      "path":  "Icons/SHEARWALL_16.png",
+                      "sha256":  "b86da059a7d245926ece7d83ac6c1f65578e06c179166da7447351ec5d797c6e",
+                      "size":  170
+                  },
+                  {
+                      "path":  "Icons/SHEARWALL_32.png",
+                      "sha256":  "8f2e30eb72cccb9dac2782c81028db6cb71b58de42441ed8788531838139ba19",
+                      "size":  301
+                  },
+                  {
+                      "path":  "Icons/STICK_16.png",
+                      "sha256":  "54589fa11a656d3eaa1b654481df9b7c3bf993a5224a84595a80e1e89fdcb281",
+                      "size":  106
+                  },
+                  {
+                      "path":  "Icons/STICK_32.png",
+                      "sha256":  "a5cf02796dab0f310c91d87d9f224e0f9e0170268b8628303e6016ddce87e0af",
+                      "size":  157
+                  },
+                  {
+                      "path":  "Icons/TESTFRAME_16.png",
+                      "sha256":  "c9e6361981f67a0bb67d1ae09d71651f6943c18e07b175fed7fc557306bfffe0",
+                      "size":  150
+                  },
+                  {
+                      "path":  "Icons/TESTFRAME_32.png",
+                      "sha256":  "42a42a2294f2b7160933413e2489e486e1774856baf8693d6f45d6e45b3464c3",
+                      "size":  222
+                  },
+                  {
+                      "path":  "Icons/TEXTREPLACE_16.png",
+                      "sha256":  "68c07a9481cfa2472de597aca8b514de73068952d7d4ef3809f4e0234e86a59d",
+                      "size":  413
+                  },
+                  {
+                      "path":  "Icons/TEXTREPLACE_32.png",
+                      "sha256":  "ab29d15095556a13d40c8337ad78abd04270a31735bdd22822b3844483f45154",
+                      "size":  833
+                  },
+                  {
+                      "path":  "Icons/UTIL_16.png",
+                      "sha256":  "9ec668f98ba4df07daac99bbad013da6c1641bef944a2f6a1d15a0dc3e45a18d",
+                      "size":  153
+                  },
+                  {
+                      "path":  "Icons/UTIL_32.png",
+                      "sha256":  "c2609888b4aaf4698df9ffcebaaa32b262e1e086f077d627caa7ba0293ddc1fc",
+                      "size":  268
+                  },
+                  {
+                      "path":  "Icons/XCLIPEXPLODE_16.png",
+                      "sha256":  "183cfbc67e09adf6c6940094b5834269fdc435ac9f8d21dc572b2884bee34bfe",
+                      "size":  380
+                  },
+                  {
+                      "path":  "Icons/XCLIPEXPLODE_32.png",
+                      "sha256":  "0e44b01689853576755987ec02a9a150c405fc26aca1fd70e82294cbf800b258",
+                      "size":  678
+                  },
+                  {
+                      "path":  "Scripts/Foundation.lsp",
+                      "sha256":  "fa83dc566ef3702aad5be0296febca81272be679d31429a0cf6e1d6d64a41a0b",
+                      "size":  82
+                  },
+                  {
+                      "path":  "Scripts/Framing.lsp",
+                      "sha256":  "9f5b24ea0e7188a87b2aea2b04c02f97ccdaa22fac60b0ae5245d9838ee8a404",
+                      "size":  94
+                  },
+                  {
+                      "path":  "Scripts/Layout.lsp",
+                      "sha256":  "33486148fee6bb9ebf11c83beaf51aa352f38a95f2a41fdff27db3116c8c5680",
+                      "size":  3090
+                  },
+                  {
+                      "path":  "Scripts/MainLoader.lsp",
+                      "sha256":  "921b37341d97462f53b3499f9d508a551b4b0905b75191d08d989f435e63715f",
+                      "size":  973
+                  },
+                  {
+                      "path":  "STools.dll",
+                      "sha256":  "e3cf534fbddf57b18a2c0b6d94b6c1df8eb6adf1e0dfd016e64d657ad71abb03",
+                      "size":  476672
+                  },
+                  {
+                      "path":  "SToolsLoader.dll",
+                      "sha256":  "37818cf7ba8c67e863eab01ee5bfd4b7e46ee22b25bacdad223313b3a6993ab7",
+                      "size":  15360
+                  },
+                  {
+                      "path":  "Templates/detail_note_presets.txt",
+                      "sha256":  "4c7afcbd332177cd5f2dff4f4bc1b4d39b1d6e05c0b687ddfb55365ee0e887ff",
+                      "size":  1265
+                  },
+                  {
+                      "path":  "Templates/Detail_Template.dwg",
+                      "sha256":  "b4f55fce31933d6780f6fe3a27c72a0088dd26e5cedc5bbcef1e6c79335939a9",
+                      "size":  5400570
+                  },
+                  {
+                      "path":  "Templates/RTW_Template.dwg",
+                      "sha256":  "a4dcad8609ceb479ef8832cf196c9b2de6417ec8babf0a8fda448486a2ae8e58",
+                      "size":  159521
+                  },
+                  {
+                      "path":  "zwcaddoc.lsp",
+                      "sha256":  "c72bdac297dc267ce7fa82282533126afe575bca8ff1d82219945b8be83ea5cb",
+                      "size":  1515
+                  }
+              ]
+}
