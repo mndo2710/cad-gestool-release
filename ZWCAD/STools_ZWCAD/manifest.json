@@ -1,5 +1,5 @@
 {
-    "version":  "2026.11.27.094150",
+    "version":  "2026.12.04.031027",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -15,6 +15,26 @@
                       "path":  "Icons/ALIGNBEAM_32.png",
                       "sha256":  "4fca0d36ef5d7a121d140dcc4da39a386abf70a14e086b30464d7ddad35ce070",
                       "size":  172
+                  },
+                  {
+                      "path":  "Icons/AUTOHEADER_16.png",
+                      "sha256":  "714603961256e33452a36065c2ad5e41dd20274d134d52c2ebf845b6ec268473",
+                      "size":  202
+                  },
+                  {
+                      "path":  "Icons/AUTOHEADER_32.png",
+                      "sha256":  "6b90571545879da975f0b5fad6568815397b77a3e4317ed38150d6599d98d8f3",
+                      "size":  247
+                  },
+                  {
+                      "path":  "Icons/AUTOZ0_16.png",
+                      "sha256":  "2dbab1896cb745f6dd06f012c85b463ec25f99244dda33939d8de9c283bc2573",
+                      "size":  364
+                  },
+                  {
+                      "path":  "Icons/AUTOZ0_32.png",
+                      "sha256":  "26cff16ca312132dc822d2df89154098d31c6973a5352509c5751b182ad38e6b",
+                      "size":  577
                   },
                   {
                       "path":  "Icons/CAA_16.png",
@@ -207,6 +227,16 @@
                       "size":  585
                   },
                   {
+                      "path":  "Icons/FIXSHEETNO_16.png",
+                      "sha256":  "36fe2e4995664ff7aef18d74853592e0b7ce48b5c580ca1cdcf4794de423d59f",
+                      "size":  313
+                  },
+                  {
+                      "path":  "Icons/FIXSHEETNO_32.png",
+                      "sha256":  "2293f3cf931683025bc773d02bde49d2e9025e788e53aa5b46ee639433d9e3c7",
+                      "size":  502
+                  },
+                  {
                       "path":  "Icons/FOOTING_16.png",
                       "sha256":  "dd1e5a1767933c3b6b79bec31c659e36a2fe4ff7abd3fa0fa8b8f077f97041e4",
                       "size":  141
@@ -277,6 +307,26 @@
                       "size":  197
                   },
                   {
+                      "path":  "Icons/OVCLOUD_16.png",
+                      "sha256":  "b328bef2bb449572fcf1eb3117e9a79686a6a9d84956cd391bf052410fa1f09d",
+                      "size":  431
+                  },
+                  {
+                      "path":  "Icons/OVCLOUD_32.png",
+                      "sha256":  "cb1100705546caa4bd66d2e41d1347f1e659181e369b4267c9148393c666eeb7",
+                      "size":  869
+                  },
+                  {
+                      "path":  "Icons/PLANBOUND_16.png",
+                      "sha256":  "bcf62d17802104e958222b04dca987e9aac2563247ffa7b644b20731369cbb8b",
+                      "size":  410
+                  },
+                  {
+                      "path":  "Icons/PLANBOUND_32.png",
+                      "sha256":  "9691a9023faab8ebf1896926f0693e1fe0d93978ed6d488ec913aca138d33c3e",
+                      "size":  543
+                  },
+                  {
                       "path":  "Icons/PTSLAB_16.png",
                       "sha256":  "2a6b36e5c571b389f9e11c1aba0e8a0d30af28347e5e2351bb63aaefae5fe568",
                       "size":  152
@@ -305,6 +355,16 @@
                       "path":  "Icons/REBAR2_32.png",
                       "sha256":  "3113f27ae519ef57f71d0b09f51f1135c658342765c49c9b950f5e5d4ef72ab2",
                       "size":  155
+                  },
+                  {
+                      "path":  "Icons/REBAR3_16.png",
+                      "sha256":  "a929c5e07a8807923a1f4a0de828cd244792f454ec5a69cae0dddfc1064736d3",
+                      "size":  270
+                  },
+                  {
+                      "path":  "Icons/REBAR3_32.png",
+                      "sha256":  "1f81277e16b165b3ed7858737828173aade3091c656a3eea8522c8929d8403f0",
+                      "size":  318
                   },
                   {
                       "path":  "Icons/RTW_16.png",
@@ -367,6 +427,16 @@
                       "size":  268
                   },
                   {
+                      "path":  "Icons/VPWALL8_16.png",
+                      "sha256":  "baa7e0c856aeeb548694b3981ed6c76c0c24957c7d4f60fbf1df6792fc9f45bb",
+                      "size":  218
+                  },
+                  {
+                      "path":  "Icons/VPWALL8_32.png",
+                      "sha256":  "5e8b7ac456c288ea605bc740d64d9bf176241f9183964136b30e151b7d0d973d",
+                      "size":  252
+                  },
+                  {
                       "path":  "Icons/XCLIPEXPLODE_16.png",
                       "sha256":  "183cfbc67e09adf6c6940094b5834269fdc435ac9f8d21dc572b2884bee34bfe",
                       "size":  380
@@ -398,12 +468,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "db1bfd32380da08b87830b65d3dcbda056b7666df4dcdf53614292da0ad1bb6f",
-                      "size":  476672
+                      "sha256":  "210429ca2fc2720d4b4386fe0724a17d46dd3fc136d153cf749b5c75fcfce685",
+                      "size":  668160
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "3463898b0cb496efc8cbc70460e0028e9c0f0f56cfa5163f0be6d2042a5876b5",
+                      "sha256":  "a41808b69595585cd3e150132f5258dcee117d7158d14fec37703ddfdaec0a7c",
                       "size":  15360
                   },
                   {
