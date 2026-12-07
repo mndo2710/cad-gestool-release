@@ -23,7 +23,8 @@ param(
     [switch]$SkipRegistry,
     [switch]$NonInteractive,
     [switch]$ForceAutoCAD,
-    [switch]$ForceZWCAD
+    [switch]$ForceZWCAD,
+    [switch]$ForceCloseCad
 )
 
 $ErrorActionPreference = "Stop"
@@ -101,26 +102,96 @@ function Build-EncodedUrl {
     return ($BaseUrl.TrimEnd('/') + "/" + ($encoded -join '/'))
 }
 
+function Test-FileLocked {
+    param([string]$Path)
+    if (-not (Test-Path -LiteralPath $Path)) { return $false }
+    try {
+        $fs = [System.IO.File]::Open($Path, [System.IO.FileMode]::Open, [System.IO.FileAccess]::ReadWrite, [System.IO.FileShare]::None)
+        $fs.Close()
+        return $false
+    } catch {
+        return $true
+    }
+}
+
 function Test-CadFileLock {
     param(
         [string]$ProcessName,
         [string]$TargetDir,
-        [string]$CadLabel
+        [string]$CadLabel,
+        [switch]$AllowAutoClose,
+        [switch]$Interactive
     )
-    $procs = Get-Process -Name $ProcessName -ErrorAction SilentlyContinue
-    if (-not $procs) { return }
+    $procs = @(Get-Process -Name $ProcessName -ErrorAction SilentlyContinue)
+    if ($procs.Count -eq 0) { return }
 
-    foreach ($dllName in @("SToolsLoader.dll", "STools.dll")) {
+    $dllNames = @("SToolsLoader.dll", "STools.dll")
+    $lockedDlls = @()
+    foreach ($dllName in $dllNames) {
         $targetDll = Join-Path $TargetDir $dllName
-        if (Test-Path -LiteralPath $targetDll) {
-            try {
-                $fs = [System.IO.File]::Open($targetDll, [System.IO.FileMode]::Open, [System.IO.FileAccess]::ReadWrite, [System.IO.FileShare]::None)
-                $fs.Close()
-            } catch {
-                throw "$CadLabel is currently running and locking '$targetDll'. Close $CadLabel completely and run install.bat again."
-            }
+        if (Test-FileLocked -Path $targetDll) {
+            $lockedDlls += $targetDll
         }
     }
+    if ($lockedDlls.Count -eq 0) { return }
+
+    $procDetails = @()
+    $pidValues = @()
+    foreach ($p in $procs) {
+        $pidValues += $p.Id
+        if ($p.MainWindowHandle -eq [IntPtr]::Zero) {
+            $procDetails += "PID $($p.Id) (background/no window)"
+        } else {
+            $title = if ([string]::IsNullOrWhiteSpace($p.MainWindowTitle)) { "window open" } else { $p.MainWindowTitle }
+            $procDetails += "PID $($p.Id) ($title)"
+        }
+    }
+    $pidList = $pidValues -join ", "
+    $lockedList = $lockedDlls -join ", "
+
+    Write-Warning "[$CadLabel] Running process(es) [$($procDetails -join '; ')] are locking: $lockedList"
+
+    $shouldClose = $AllowAutoClose.IsPresent
+    if (-not $shouldClose -and $Interactive) {
+        $ans = Read-Host "Close $CadLabel process(es) (PID: $pidList) now and continue? [Y/N]"
+        $shouldClose = ($ans -match '^(?i)y(es)?$')
+    }
+
+    if ($shouldClose) {
+        foreach ($p in $procs) {
+            Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+        }
+
+        for ($attempt = 0; $attempt -lt 10; $attempt++) {
+            $stillLocked = @($lockedDlls | Where-Object { Test-FileLocked -Path $_ })
+            if ($stillLocked.Count -eq 0) {
+                Write-Host "[$CadLabel OK] Closed $CadLabel and released file lock."
+                return
+            }
+            Start-Sleep -Milliseconds 500
+        }
+
+        $stillLocked = @($lockedDlls | Where-Object { Test-FileLocked -Path $_ })
+        $unmovable = @()
+        $stamp = Get-Date -Format "yyyyMMdd_HHmmss"
+        foreach ($dll in $stillLocked) {
+            $movedPath = "$dll.old.$stamp"
+            try {
+                [System.IO.File]::Move($dll, $movedPath)
+            } catch {
+                $unmovable += $dll
+            }
+        }
+
+        if ($unmovable.Count -eq 0) {
+            Write-Host "[$CadLabel OK] Moved locked file(s) aside (zombie/background $CadLabel PID: $pidList); installation will continue."
+            return
+        }
+
+        throw "$CadLabel PID(s) [$pidList] could not be terminated (likely a hung process in another Windows session or elevated process) and '$($unmovable -join "', '")' could not be moved aside. End $ProcessName.exe in Task Manager (as Administrator) or reboot Windows and try again."
+    }
+
+    throw "$CadLabel is currently running (PID: $pidList) and locking '$lockedList'. Close $CadLabel completely (check Task Manager for background '$ProcessName.exe' processes or run: taskkill /F /IM $ProcessName.exe) and run install.bat again."
 }
 
 function Add-SemicolonPath {
@@ -331,8 +402,8 @@ function Sync-PackageToTarget {
 
     New-Item -ItemType Directory -Force -Path $TargetDir | Out-Null
 
-    # Clean leftover temp/pending files
-    Get-ChildItem -Path $TargetDir -Recurse -Include "*.tmp","SToolsLoader.dll.pending" -ErrorAction SilentlyContinue |
+    # Clean leftover temp/pending/old locked files
+    Get-ChildItem -Path $TargetDir -Recurse -Include "*.tmp","SToolsLoader.dll.pending","*.old.*" -ErrorAction SilentlyContinue |
         Remove-Item -Force -ErrorAction SilentlyContinue
 
     $localCandidates = New-Object System.Collections.Generic.List[string]
@@ -382,6 +453,7 @@ function Sync-PackageToTarget {
     }
 
     $fullTarget = [System.IO.Path]::GetFullPath($TargetDir).TrimEnd('\') + '\'
+    $expectedPaths = New-Object System.Collections.Generic.HashSet[string]([System.StringComparer]::OrdinalIgnoreCase)
     $downloaded = 0
     $skipped = 0
     $total = $manifest.files.Count
@@ -394,6 +466,7 @@ function Sync-PackageToTarget {
         if (-not $destPath.StartsWith($fullTarget, [System.StringComparison]::OrdinalIgnoreCase)) {
             continue
         }
+        [void]$expectedPaths.Add($destPath)
 
         if (Test-Path -LiteralPath $destPath) {
             $localHash = Get-Sha256HexFromFile -Path $destPath
@@ -429,8 +502,29 @@ function Sync-PackageToTarget {
         $downloaded++
     }
 
+    $pruned = 0
+    foreach ($managedSub in @("Icons", "Scripts")) {
+        $managedDir = Join-Path $TargetDir $managedSub
+        if (-not (Test-Path -LiteralPath $managedDir)) { continue }
+        $existingFiles = Get-ChildItem -LiteralPath $managedDir -Recurse -File -ErrorAction SilentlyContinue
+        foreach ($ef in $existingFiles) {
+            if (-not $expectedPaths.Contains($ef.FullName)) {
+                try {
+                    Remove-Item -LiteralPath $ef.FullName -Force -ErrorAction Stop
+                    $pruned++
+                } catch {
+                }
+            }
+        }
+        $remaining = Get-ChildItem -LiteralPath $managedDir -Recurse -File -ErrorAction SilentlyContinue
+        if (-not $remaining -or $remaining.Count -eq 0) {
+            Remove-Item -LiteralPath $managedDir -Recurse -Force -ErrorAction SilentlyContinue
+        }
+    }
+
     [System.IO.File]::WriteAllBytes((Join-Path $TargetDir "manifest.json"), $manifestBytes)
-    Write-Host "[$CadLabel OK] Synced v$($manifest.version) ($downloaded updated, $skipped unchanged, $total total) -> $TargetDir"
+    $pruneNote = if ($pruned -gt 0) { ", $pruned obsolete removed" } else { "" }
+    Write-Host "[$CadLabel OK] Synced v$($manifest.version) ($downloaded updated, $skipped unchanged$pruneNote, $total total) -> $TargetDir"
 
     return $chosenLocalDir
 }
@@ -636,76 +730,83 @@ function Configure-ZwCadRegistry {
 }
 
 # --- Main Installer Flow ---
-$srcRoot = ([string]$env:STOOLS_INSTALL_SRC).TrimEnd('\')
+try {
+    $srcRoot = ([string]$env:STOOLS_INSTALL_SRC).TrimEnd('\')
+    $isInteractive = (-not $NonInteractive) -and [Environment]::UserInteractive
 
-$hasAutoCAD = $ForceAutoCAD -or (Test-Path "HKCU:\Software\Autodesk\AutoCAD") -or
-    (@("2020", "2021", "2022", "2023", "2024", "2025") | Where-Object { Test-Path "C:\Program Files\Autodesk\AutoCAD $_" } | Select-Object -First 1)
+    $hasAutoCAD = $ForceAutoCAD -or (Test-Path "HKCU:\Software\Autodesk\AutoCAD") -or
+        (@("2020", "2021", "2022", "2023", "2024", "2025", "2026") | Where-Object { Test-Path "C:\Program Files\Autodesk\AutoCAD $_" } | Select-Object -First 1)
 
-$hasZWCAD = $ForceZWCAD -or (Test-Path "HKCU:\Software\ZWSOFT\ZWCAD") -or
-    (@("2024", "2025", "2026", "2027") | Where-Object { Test-Path "C:\Program Files\ZWSOFT\ZWCAD $_" } | Select-Object -First 1)
+    $hasZWCAD = $ForceZWCAD -or (Test-Path "HKCU:\Software\ZWSOFT\ZWCAD") -or
+        (@("2024", "2025", "2026", "2027") | Where-Object { Test-Path "C:\Program Files\ZWSOFT\ZWCAD $_" } | Select-Object -First 1)
 
-if (-not $hasAutoCAD -and -not $hasZWCAD) {
-    throw "Neither AutoCAD nor ZWCAD was detected on this machine."
-}
+    if (-not $hasAutoCAD -and -not $hasZWCAD) {
+        throw "Neither AutoCAD nor ZWCAD was detected on this machine."
+    }
 
-if ($hasAutoCAD) { Test-CadFileLock -ProcessName "acad" -TargetDir $AutoCadTargetDir -CadLabel "AutoCAD" }
-if ($hasZWCAD)   { Test-CadFileLock -ProcessName "ZWCAD" -TargetDir $ZwCadTargetDir -CadLabel "ZWCAD" }
+    if ($hasAutoCAD) { Test-CadFileLock -ProcessName "acad" -TargetDir $AutoCadTargetDir -CadLabel "AutoCAD" -AllowAutoClose:$ForceCloseCad -Interactive:$isInteractive }
+    if ($hasZWCAD)   { Test-CadFileLock -ProcessName "ZWCAD" -TargetDir $ZwCadTargetDir -CadLabel "ZWCAD" -AllowAutoClose:$ForceCloseCad -Interactive:$isInteractive }
 
-$effectiveLan = $LanRoot.Trim()
-if ([string]::IsNullOrWhiteSpace($effectiveLan) -and -not [string]::IsNullOrWhiteSpace($env:STOOLS_LAN_DIR)) {
-    $effectiveLan = $env:STOOLS_LAN_DIR.Trim()
-}
+    $effectiveLan = $LanRoot.Trim()
+    if ([string]::IsNullOrWhiteSpace($effectiveLan) -and -not [string]::IsNullOrWhiteSpace($env:STOOLS_LAN_DIR)) {
+        $effectiveLan = $env:STOOLS_LAN_DIR.Trim()
+    }
 
-if (-not $NonInteractive -and [Environment]::UserInteractive -and [string]::IsNullOrWhiteSpace($effectiveLan)) {
-    $hasExistingUnc = $false
-    foreach ($cfgFile in @((Join-Path $AutoCadTargetDir "update_config.json"), (Join-Path $ZwCadTargetDir "update_config.json"))) {
-        if (Test-Path -LiteralPath $cfgFile) {
-            try {
-                $old = Get-Content -LiteralPath $cfgFile -Raw | ConvertFrom-Json
-                if ($old -and $old.lanSourceDirs) {
-                    foreach ($d in $old.lanSourceDirs) {
-                        if ($d -and $d.StartsWith("\\")) { $hasExistingUnc = $true; break }
+    if ($isInteractive -and [string]::IsNullOrWhiteSpace($effectiveLan)) {
+        $hasExistingUnc = $false
+        foreach ($cfgFile in @((Join-Path $AutoCadTargetDir "update_config.json"), (Join-Path $ZwCadTargetDir "update_config.json"))) {
+            if (Test-Path -LiteralPath $cfgFile) {
+                try {
+                    $old = Get-Content -LiteralPath $cfgFile -Raw | ConvertFrom-Json
+                    if ($old -and $old.lanSourceDirs) {
+                        foreach ($d in $old.lanSourceDirs) {
+                            if ($d -and $d.StartsWith("\\")) { $hasExistingUnc = $true; break }
+                        }
                     }
-                }
-            } catch {}
+                } catch {}
+            }
+        }
+        if (-not $hasExistingUnc) {
+            Write-Host ""
+            $inputLan = Read-Host "Optional: Enter shared LAN folder (e.g. \\\\SERVER\\Share\\STools) or press Enter to install from GitHub"
+            if (-not [string]::IsNullOrWhiteSpace($inputLan)) {
+                $effectiveLan = $inputLan.Trim()
+            }
         }
     }
-    if (-not $hasExistingUnc) {
+
+    $baseRelease = $ReleaseBaseUrl.TrimEnd('/')
+
+    if ($hasAutoCAD) {
         Write-Host ""
-        $inputLan = Read-Host "Optional: Enter shared LAN folder (e.g. \\\\SERVER\\Share\\STools) or press Enter to install from GitHub"
-        if (-not [string]::IsNullOrWhiteSpace($inputLan)) {
-            $effectiveLan = $inputLan.Trim()
+        Write-Host "=== Installing STools for AutoCAD -> $AutoCadTargetDir ==="
+        $adjAcad = if ($srcRoot) { Join-Path $srcRoot "AutoCAD\STools" } else { "" }
+        $acadRemote = "$baseRelease/AutoCAD/STools"
+        $usedLocal = Sync-PackageToTarget -CadLabel "AutoCAD" -SubFolder "AutoCAD\STools" -TargetDir $AutoCadTargetDir -AdjacentDir $adjAcad -LanRoot $effectiveLan -RemoteBaseUrl $acadRemote
+        $localHint = if ($usedLocal -and -not $usedLocal.StartsWith("\\")) { $usedLocal } else { "" }
+        Write-ZeroTokenUpdateConfig -TargetDir $AutoCadTargetDir -RawBaseUrl $acadRemote -LanRoot $effectiveLan -SubFolder "AutoCAD\STools" -AdjacentDir $localHint
+        if (-not $SkipRegistry) {
+            Configure-AutoCadRegistry -InstallDir $AutoCadTargetDir
         }
     }
-}
 
-$baseRelease = $ReleaseBaseUrl.TrimEnd('/')
-
-if ($hasAutoCAD) {
-    Write-Host ""
-    Write-Host "=== Installing STools for AutoCAD -> $AutoCadTargetDir ==="
-    $adjAcad = if ($srcRoot) { Join-Path $srcRoot "AutoCAD\STools" } else { "" }
-    $acadRemote = "$baseRelease/AutoCAD/STools"
-    $usedLocal = Sync-PackageToTarget -CadLabel "AutoCAD" -SubFolder "AutoCAD\STools" -TargetDir $AutoCadTargetDir -AdjacentDir $adjAcad -LanRoot $effectiveLan -RemoteBaseUrl $acadRemote
-    $localHint = if ($usedLocal -and -not $usedLocal.StartsWith("\\")) { $usedLocal } else { "" }
-    Write-ZeroTokenUpdateConfig -TargetDir $AutoCadTargetDir -RawBaseUrl $acadRemote -LanRoot $effectiveLan -SubFolder "AutoCAD\STools" -AdjacentDir $localHint
-    if (-not $SkipRegistry) {
-        Configure-AutoCadRegistry -InstallDir $AutoCadTargetDir
+    if ($hasZWCAD) {
+        Write-Host ""
+        Write-Host "=== Installing STools for ZWCAD -> $ZwCadTargetDir ==="
+        $adjZw = if ($srcRoot) { Join-Path $srcRoot "ZWCAD\STools_ZWCAD" } else { "" }
+        $zwRemote = "$baseRelease/ZWCAD/STools_ZWCAD"
+        $usedLocal = Sync-PackageToTarget -CadLabel "ZWCAD" -SubFolder "ZWCAD\STools_ZWCAD" -TargetDir $ZwCadTargetDir -AdjacentDir $adjZw -LanRoot $effectiveLan -RemoteBaseUrl $zwRemote
+        $localHint = if ($usedLocal -and -not $usedLocal.StartsWith("\\")) { $usedLocal } else { "" }
+        Write-ZeroTokenUpdateConfig -TargetDir $ZwCadTargetDir -RawBaseUrl $zwRemote -LanRoot $effectiveLan -SubFolder "ZWCAD\STools_ZWCAD" -AdjacentDir $localHint
+        if (-not $SkipRegistry) {
+            Configure-ZwCadRegistry -InstallDir $ZwCadTargetDir
+        }
     }
-}
 
-if ($hasZWCAD) {
     Write-Host ""
-    Write-Host "=== Installing STools for ZWCAD -> $ZwCadTargetDir ==="
-    $adjZw = if ($srcRoot) { Join-Path $srcRoot "ZWCAD\STools_ZWCAD" } else { "" }
-    $zwRemote = "$baseRelease/ZWCAD/STools_ZWCAD"
-    $usedLocal = Sync-PackageToTarget -CadLabel "ZWCAD" -SubFolder "ZWCAD\STools_ZWCAD" -TargetDir $ZwCadTargetDir -AdjacentDir $adjZw -LanRoot $effectiveLan -RemoteBaseUrl $zwRemote
-    $localHint = if ($usedLocal -and -not $usedLocal.StartsWith("\\")) { $usedLocal } else { "" }
-    Write-ZeroTokenUpdateConfig -TargetDir $ZwCadTargetDir -RawBaseUrl $zwRemote -LanRoot $effectiveLan -SubFolder "ZWCAD\STools_ZWCAD" -AdjacentDir $localHint
-    if (-not $SkipRegistry) {
-        Configure-ZwCadRegistry -InstallDir $ZwCadTargetDir
-    }
+    Write-Host "[ALL] STools installation complete! Open AutoCAD / ZWCAD to use STools."
+} catch {
+    Write-Host ""
+    Write-Host "[ERROR] $($_.Exception.Message)" -ForegroundColor Red
+    exit 1
 }
-
-Write-Host ""
-Write-Host "[ALL] STools installation complete! Open AutoCAD / ZWCAD to use STools."
