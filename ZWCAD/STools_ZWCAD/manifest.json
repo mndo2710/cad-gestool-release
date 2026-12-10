@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.07.153821",
+    "version":  "2026.12.10.021034",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -45,6 +45,16 @@
                       "path":  "Icons/GES_AUTOZ0_32.png",
                       "sha256":  "26cff16ca312132dc822d2df89154098d31c6973a5352509c5751b182ad38e6b",
                       "size":  577
+                  },
+                  {
+                      "path":  "Icons/GES_BATCHBP_16.png",
+                      "sha256":  "63ca5b4d372946f411352f7df40702a4569e302db0a9822fb626ec947c9f7ada",
+                      "size":  603
+                  },
+                  {
+                      "path":  "Icons/GES_BATCHBP_32.png",
+                      "sha256":  "5e921737c610739db4b625395ea07c90a53be0efc45f649ceddf92c216b6bee8",
+                      "size":  1059
                   },
                   {
                       "path":  "Icons/GES_CAA_16.png",
@@ -157,6 +167,16 @@
                       "size":  442
                   },
                   {
+                      "path":  "Icons/GES_SETBYLAYER_16.png",
+                      "sha256":  "4934207db092768082e1c9482bf6038c1ae711a8eba2859c76460a8ef89fcd4e",
+                      "size":  654
+                  },
+                  {
+                      "path":  "Icons/GES_SETBYLAYER_32.png",
+                      "sha256":  "7a8099657cd38fde9a79e102473eb5ade32a227f75a1ae68d53c910ea533fa1e",
+                      "size":  1222
+                  },
+                  {
                       "path":  "Icons/GES_SSM_16.png",
                       "sha256":  "d6ed2d6dec63191408bdf82b306ac2073872f7fcf3b07055921c1b1aa6b8d2e1",
                       "size":  458
@@ -218,12 +238,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "d08c87243638f5e8f41dc68f9306fbf2e39b8689ad9770a569287f3f8a0052e0",
-                      "size":  944640
+                      "sha256":  "8410f651d96628adbb7ed9e3e482fd916505c1c1c4efdbf4c2e13c0ae6683e1a",
+                      "size":  1118208
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "56ead1b4cec778d495f5a6b29fcba4183609b07c00930accabf056f3a475b6a0",
+                      "sha256":  "6138ecaeefc706f406db60700574376015d44545cf3924e3e42cb6b8e49fd373",
                       "size":  16384
                   },
                   {
@@ -240,6 +260,31 @@
                       "path":  "Templates/RTW_Template.dwg",
                       "sha256":  "a4dcad8609ceb479ef8832cf196c9b2de6417ec8babf0a8fda448486a2ae8e58",
                       "size":  159521
+                  },
+                  {
+                      "path":  "Templates/simpson_catalog.json",
+                      "sha256":  "77038613b5291f26f9f895ae9e9caf903b4832bc120a355c453879685f3930ed",
+                      "size":  116835
+                  },
+                  {
+                      "path":  "Templates/Simpson_CFS.dwg",
+                      "sha256":  "9bde07c4fe0ae4220f57798819908947731512a92c88b95bb74a8a769b8b333f",
+                      "size":  5822768
+                  },
+                  {
+                      "path":  "Templates/simpson_cfs_previews.json",
+                      "sha256":  "464e1cd2ccb69f10540a7b1d7d4971c5e3dba4f7c8a4c0e8b83acfe0c26b598f",
+                      "size":  9367748
+                  },
+                  {
+                      "path":  "Templates/Simpson_Connectors.dwg",
+                      "sha256":  "3c2b056e34155ea60bae63ec11151136e31ae49c1cba3406b06b68d8d996a471",
+                      "size":  1661911
+                  },
+                  {
+                      "path":  "Templates/simpson_previews.json",
+                      "sha256":  "837fbc3b3b2102c23ec33b53d4192c8c29eb4e72d800127d33684c03ec30ef41",
+                      "size":  3044206
                   },
                   {
                       "path":  "zwcaddoc.lsp",
