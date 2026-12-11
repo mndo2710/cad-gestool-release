@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.10.051214",
+    "version":  "2026.12.11.002307",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -107,6 +107,16 @@
                       "size":  502
                   },
                   {
+                      "path":  "Icons/GES_NEWDETAIL_16.png",
+                      "sha256":  "a87b3e4cb0bf8f06182e23775538092a509f4ef4d395283c5b0557d95d55c80c",
+                      "size":  432
+                  },
+                  {
+                      "path":  "Icons/GES_NEWDETAIL_32.png",
+                      "sha256":  "858bccbbfeabbff8cc1990a42283acecc2d6c292c8abf38bbaa4f3738c81cb01",
+                      "size":  648
+                  },
+                  {
                       "path":  "Icons/GES_OVCLOUD_16.png",
                       "sha256":  "b328bef2bb449572fcf1eb3117e9a79686a6a9d84956cd391bf052410fa1f09d",
                       "size":  431
@@ -155,6 +165,16 @@
                       "path":  "Icons/GES_REBAR3_32.png",
                       "sha256":  "1f81277e16b165b3ed7858737828173aade3091c656a3eea8522c8929d8403f0",
                       "size":  318
+                  },
+                  {
+                      "path":  "Icons/GES_RIBBONCONFIG_16.png",
+                      "sha256":  "6436aa8c8d05acb215adb2e880a82af6ac716a600b7dd17dfb26aa35e58aa033",
+                      "size":  433
+                  },
+                  {
+                      "path":  "Icons/GES_RIBBONCONFIG_32.png",
+                      "sha256":  "eb1bd054109eeb170c1780557532d869eabbcbca0567cc0cb1a49453ead50f2f",
+                      "size":  623
                   },
                   {
                       "path":  "Icons/GES_RTW_16.png",
@@ -238,12 +258,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "2c081f80fc63f2c6e2cb692055e7660b40138acf9c46c24e0fb37d70eb34719a",
-                      "size":  1121280
+                      "sha256":  "784463c77dea4c6cf5286bc27513ada134a83521e2d408580b59bb15fe0f7346",
+                      "size":  1176576
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "4052374df6af1bc81a014aab29f37f73cb260c2be9750987cf4726a3c8ddc9e1",
+                      "sha256":  "794af76679c745609896b63f00e2f5b3b2eaa981a300c0a91cc7adeca2444ec1",
                       "size":  16384
                   },
                   {
