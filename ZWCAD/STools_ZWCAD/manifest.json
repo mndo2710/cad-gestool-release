@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.11.084631",
+    "version":  "2026.12.11.091720",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -107,6 +107,26 @@
                       "size":  641
                   },
                   {
+                      "path":  "Icons/GES_DIMCABLE_16.png",
+                      "sha256":  "086a0a51f8dc57d9da401d8d7df4d6286c2fc152ad87cec78428d2642837bcd1",
+                      "size":  230
+                  },
+                  {
+                      "path":  "Icons/GES_DIMCABLE_32.png",
+                      "sha256":  "9f801093f0453786907f8f037c40f27f5f062aeb4648a848b311e4b113d7e7a8",
+                      "size":  317
+                  },
+                  {
+                      "path":  "Icons/GES_DRAWCABLE_16.png",
+                      "sha256":  "315efd4f3661eb84da368186e32f81029ed1d07a4ac5df09779423d65e2e2a04",
+                      "size":  407
+                  },
+                  {
+                      "path":  "Icons/GES_DRAWCABLE_32.png",
+                      "sha256":  "8ff9da455f86116762407f0cd085031f86de95848fdce4dd5288c1df259d5521",
+                      "size":  574
+                  },
+                  {
                       "path":  "Icons/GES_FIXSHEETNO_16.png",
                       "sha256":  "36fe2e4995664ff7aef18d74853592e0b7ce48b5c580ca1cdcf4794de423d59f",
                       "size":  313
@@ -123,8 +143,18 @@
                   },
                   {
                       "path":  "Icons/GES_GT_32.png",
-                      "sha256":  "4fe1d5e3a8abb3c08989faa8dc7d79351ca80c567cac90ffcf39fc2bfa2cbf3b",
-                      "size":  856
+                      "sha256":  "bc10ddc802ed2f90df09f89d04746267d4bac31b3e5ee8c18b9651900e520ac1",
+                      "size":  931
+                  },
+                  {
+                      "path":  "Icons/GES_MANUALCABLE_16.png",
+                      "sha256":  "a590d462dbe512bedcdf05f871402ebb30bf738d8769730fe517ea45d293c378",
+                      "size":  287
+                  },
+                  {
+                      "path":  "Icons/GES_MANUALCABLE_32.png",
+                      "sha256":  "66850f78471a6bc7fe438ef8e602f78bc1e2bdd13e22fc0880bbacf2d9f674e1",
+                      "size":  443
                   },
                   {
                       "path":  "Icons/GES_NEWDETAIL_16.png",
@@ -155,6 +185,16 @@
                       "path":  "Icons/GES_PLANBOUND_32.png",
                       "sha256":  "9691a9023faab8ebf1896926f0693e1fe0d93978ed6d488ec913aca138d33c3e",
                       "size":  543
+                  },
+                  {
+                      "path":  "Icons/GES_PTGARAGE_16.png",
+                      "sha256":  "0160f1992e2f04bf968ec9516e47c78d000eee07d15ac2bb7f85cc0690dec221",
+                      "size":  374
+                  },
+                  {
+                      "path":  "Icons/GES_PTGARAGE_32.png",
+                      "sha256":  "8b543ceb454c2aa29a3f5d7ac4def5bb8a35bc2af957d9ff5f05a50fcc1d392b",
+                      "size":  688
                   },
                   {
                       "path":  "Icons/GES_REBAR1_16.png",
@@ -278,12 +318,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "b068d207110910feda4e36f8445442ff0eb228edacda116113d1ae0aa20d4cab",
-                      "size":  1248768
+                      "sha256":  "53b942e087aa59023dc1010f31515dca81a46f62fe5b072c76af1cc0fbc683cf",
+                      "size":  1372672
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "fddbd8791605a9d1b2689b1ef686f11916997ba674343a0e4ada3eddb758ebd3",
+                      "sha256":  "1f6355f00ffab9073431bc7fd645e378b568b22ae2fcea1b8e0142b2b6d3fd2b",
                       "size":  16384
                   },
                   {
