@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.11.091720",
+    "version":  "2026.12.14.001903",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -35,6 +35,16 @@
                       "path":  "Icons/GES_AML_32.png",
                       "sha256":  "00c81551c2c3b18902ae28fa145a3c68c0bf3f94a7a26c803a805b659510e0da",
                       "size":  1371
+                  },
+                  {
+                      "path":  "Icons/GES_AUTOCABLE_16.png",
+                      "sha256":  "315efd4f3661eb84da368186e32f81029ed1d07a4ac5df09779423d65e2e2a04",
+                      "size":  407
+                  },
+                  {
+                      "path":  "Icons/GES_AUTOCABLE_32.png",
+                      "sha256":  "8ff9da455f86116762407f0cd085031f86de95848fdce4dd5288c1df259d5521",
+                      "size":  574
                   },
                   {
                       "path":  "Icons/GES_AUTOHEADER_16.png",
@@ -115,16 +125,6 @@
                       "path":  "Icons/GES_DIMCABLE_32.png",
                       "sha256":  "9f801093f0453786907f8f037c40f27f5f062aeb4648a848b311e4b113d7e7a8",
                       "size":  317
-                  },
-                  {
-                      "path":  "Icons/GES_DRAWCABLE_16.png",
-                      "sha256":  "315efd4f3661eb84da368186e32f81029ed1d07a4ac5df09779423d65e2e2a04",
-                      "size":  407
-                  },
-                  {
-                      "path":  "Icons/GES_DRAWCABLE_32.png",
-                      "sha256":  "8ff9da455f86116762407f0cd085031f86de95848fdce4dd5288c1df259d5521",
-                      "size":  574
                   },
                   {
                       "path":  "Icons/GES_FIXSHEETNO_16.png",
@@ -277,6 +277,36 @@
                       "size":  833
                   },
                   {
+                      "path":  "Icons/GES_VIEWALL_16.png",
+                      "sha256":  "8190d1df614bdae229c38e74a9192f0ab0bba5ee02934ef562bfad10dc1d61ed",
+                      "size":  291
+                  },
+                  {
+                      "path":  "Icons/GES_VIEWALL_32.png",
+                      "sha256":  "f2c26f13f41ba69fe579ea2c081e153849d9e0225990ef6214bafd9ad1ab3266",
+                      "size":  499
+                  },
+                  {
+                      "path":  "Icons/GES_VIEWFNDN_16.png",
+                      "sha256":  "f428ebe8c171b2f8897f9a681e8a718fa75a08a3782b9e56ca66e2c79bc17447",
+                      "size":  346
+                  },
+                  {
+                      "path":  "Icons/GES_VIEWFNDN_32.png",
+                      "sha256":  "4192a07f89167200bae0679f0eb2f4b086288ef3d362f8578de973c2d7d9c103",
+                      "size":  581
+                  },
+                  {
+                      "path":  "Icons/GES_VIEWFRAME_16.png",
+                      "sha256":  "e84c50a003d414ce327641112a14ac3f3554b5632505a128842956156bcadf80",
+                      "size":  383
+                  },
+                  {
+                      "path":  "Icons/GES_VIEWFRAME_32.png",
+                      "sha256":  "cbe44586fa99d08790fdbdfc589c804ecb19a22d75e33703198105f25e5386bf",
+                      "size":  744
+                  },
+                  {
                       "path":  "Icons/GES_VPWALL8_16.png",
                       "sha256":  "baa7e0c856aeeb548694b3981ed6c76c0c24957c7d4f60fbf1df6792fc9f45bb",
                       "size":  218
@@ -318,12 +348,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "53b942e087aa59023dc1010f31515dca81a46f62fe5b072c76af1cc0fbc683cf",
-                      "size":  1372672
+                      "sha256":  "3a2891bb78f63e67e8cd679e76737554ba202b4b393d44abfb0ea70e6b63a203",
+                      "size":  1413120
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "1f6355f00ffab9073431bc7fd645e378b568b22ae2fcea1b8e0142b2b6d3fd2b",
+                      "sha256":  "a719f07a8e3e5c3298272c460213c3b95d22dc573c804c581cce9b6ee89f3b6b",
                       "size":  16384
                   },
                   {
@@ -340,6 +370,11 @@
                       "path":  "Templates/GT_Template.dwg",
                       "sha256":  "3b7ba7f06ba2d8730aaa7cc1008b0b8a3cc229240a45d00a7e3e580c74f157e3",
                       "size":  37376
+                  },
+                  {
+                      "path":  "Templates/PT_Template.dwg",
+                      "sha256":  "60b26600abeeb6b393b10c0daffbb95c3eb6f29850b781812eebeee5b6ba4bbc",
+                      "size":  28996
                   },
                   {
                       "path":  "Templates/RTW_Template.dwg",
