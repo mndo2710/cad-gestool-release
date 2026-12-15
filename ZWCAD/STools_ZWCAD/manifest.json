@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.15.001638",
+    "version":  "2026.12.15.023000",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -177,6 +177,16 @@
                       "size":  443
                   },
                   {
+                      "path":  "Icons/GES_MROOF_16.png",
+                      "sha256":  "42ddd80468e518f4a74016dabf9a8597d7cb383cf2a8d4d9ed9a72226835c211",
+                      "size":  534
+                  },
+                  {
+                      "path":  "Icons/GES_MROOF_32.png",
+                      "sha256":  "481c01ece4bfdc7dc4ae29b60361d28c43dc4bca7230db224b7f4861a6801082",
+                      "size":  943
+                  },
+                  {
                       "path":  "Icons/GES_NEWDETAIL_16.png",
                       "sha256":  "a87b3e4cb0bf8f06182e23775538092a509f4ef4d395283c5b0557d95d55c80c",
                       "size":  432
@@ -185,16 +195,6 @@
                       "path":  "Icons/GES_NEWDETAIL_32.png",
                       "sha256":  "858bccbbfeabbff8cc1990a42283acecc2d6c292c8abf38bbaa4f3738c81cb01",
                       "size":  648
-                  },
-                  {
-                      "path":  "Icons/GES_OVCLOUD_16.png",
-                      "sha256":  "b328bef2bb449572fcf1eb3117e9a79686a6a9d84956cd391bf052410fa1f09d",
-                      "size":  431
-                  },
-                  {
-                      "path":  "Icons/GES_OVCLOUD_32.png",
-                      "sha256":  "cb1100705546caa4bd66d2e41d1347f1e659181e369b4267c9148393c666eeb7",
-                      "size":  869
                   },
                   {
                       "path":  "Icons/GES_PLANBOUND_16.png",
@@ -378,12 +378,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "d0446ba82569ace61cc6719aa04f277a80cea13ab967f346fdc05956a1ef4d80",
-                      "size":  1501184
+                      "sha256":  "81693823d6cf1b54e80624ee11a9ea11de889e21828412348c9ddb0188cd4379",
+                      "size":  1542144
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "532a28ebcda9e6e5fbeb8d76fdb2d86e9f4794db34ae86e42d24d8dab11c5539",
+                      "sha256":  "f65d79f634dda9d858ca39029a1e35535370fcd64729994ccb13a7a695de1960",
                       "size":  16384
                   },
                   {
@@ -403,8 +403,8 @@
                   },
                   {
                       "path":  "Templates/LGSteel_Template.dwg",
-                      "sha256":  "07a54dc0c687a83ffcacfcc4569f2319f8af0bff72790352b1436e41d8c3bb1b",
-                      "size":  25503
+                      "sha256":  "5708f40ae02988ce6734b38f4ec1244cdbc97e7bd313b33d0ff84824a80018f5",
+                      "size":  29829
                   },
                   {
                       "path":  "Templates/PT_Template.dwg",
