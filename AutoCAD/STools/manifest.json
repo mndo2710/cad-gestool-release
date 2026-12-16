@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.16.155519",
+    "version":  "2026.12.16.155830",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -388,12 +388,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "f9643a9a9d1a740ab75be6061df437607182d20c7bf71754d27dd87a9d514b93",
+                      "sha256":  "edc666705a9d2d2ed77d5add51711b8d909eb60afaa2c7590579e3b13f3d6ced",
                       "size":  1629696
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "7dd747df8f6761fd9f7a0c40fac79f70dfe0c9eab61fa5a52a270d4e4e3e9104",
+                      "sha256":  "ce969ec03dfe64ee9288e4a17083fd8419a1e40cfed16b4ccd47194980629fe0",
                       "size":  15872
                   },
                   {
