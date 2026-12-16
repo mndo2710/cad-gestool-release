@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.15.040610",
+    "version":  "2026.12.16.155519",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -307,6 +307,16 @@
                       "size":  833
                   },
                   {
+                      "path":  "Icons/GES_VERSION_16.png",
+                      "sha256":  "cfd4de61c1868f788c09b8be2f0b5cdd904aa3b6537ec39a9a03bd3903203792",
+                      "size":  526
+                  },
+                  {
+                      "path":  "Icons/GES_VERSION_32.png",
+                      "sha256":  "33f9efeb359f35e2c18784e7c03753991dedeb119a9fed3835378a54df7a90d8",
+                      "size":  871
+                  },
+                  {
                       "path":  "Icons/GES_VIEWALL_16.png",
                       "sha256":  "8190d1df614bdae229c38e74a9192f0ab0bba5ee02934ef562bfad10dc1d61ed",
                       "size":  291
@@ -378,13 +388,13 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "750050bc11d14fefcda5b478d5ab29eff03a1b60c4e5f9bdb1be6346973d139d",
-                      "size":  1552384
+                      "sha256":  "5a7b9355f389d3d62d2c3a219bfc8ba9519ba2c7f9d01243db85aaf2eb24fb0f",
+                      "size":  1630208
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "3eeb3f2226068098bc509382f63a8f85b6b50b0a92e2b145869ab15ff838a283",
-                      "size":  16384
+                      "sha256":  "19f45f07651a4bf03b8c502c5f0af0899dfd24153630029e44804f352511c134",
+                      "size":  15872
                   },
                   {
                       "path":  "Templates/detail_note_presets.txt",
