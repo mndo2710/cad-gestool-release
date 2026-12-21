@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.16.155830",
+    "version":  "2026.12.21.030231",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -167,6 +167,16 @@
                       "size":  563
                   },
                   {
+                      "path":  "Icons/GES_LGSTUDEDIT_16.png",
+                      "sha256":  "b137b406b23a19819cce55797ddd0bdc9f38dbee8675c8ca7f447618eec41b83",
+                      "size":  451
+                  },
+                  {
+                      "path":  "Icons/GES_LGSTUDEDIT_32.png",
+                      "sha256":  "9a63e134ec7bd8e0995fe7a99b20e89d4b5c3a18aa95193696700e127d4e642c",
+                      "size":  677
+                  },
+                  {
                       "path":  "Icons/GES_MANUALCABLE_16.png",
                       "sha256":  "a590d462dbe512bedcdf05f871402ebb30bf738d8769730fe517ea45d293c378",
                       "size":  287
@@ -195,6 +205,16 @@
                       "path":  "Icons/GES_NEWDETAIL_32.png",
                       "sha256":  "858bccbbfeabbff8cc1990a42283acecc2d6c292c8abf38bbaa4f3738c81cb01",
                       "size":  648
+                  },
+                  {
+                      "path":  "Icons/GES_NEWDETSHEET_16.png",
+                      "sha256":  "175d1ced9501ece229e66f7a248e712091c7f7b21b6a8b2fd68fb449f339e4de",
+                      "size":  425
+                  },
+                  {
+                      "path":  "Icons/GES_NEWDETSHEET_32.png",
+                      "sha256":  "5cd1f01c7ce5ba36c6ff6d3c426002a8f63e4cb60eb0163ce0f244288731b258",
+                      "size":  725
                   },
                   {
                       "path":  "Icons/GES_PLANBOUND_16.png",
@@ -388,12 +408,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "8d051299e99843753f8822c744797edaae968414b19160b42ae5ec6a0832eee5",
-                      "size":  1630208
+                      "sha256":  "6e68c061358b9e4096d90dd2dbd8a751f4513d8c8f2790d2bd496e7cebf65def",
+                      "size":  1749504
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "91b8e4b59963088d2bcd0bc199514e8ae59bac42dfe9e6e1e2b78c7ebff06e31",
+                      "sha256":  "11d5624f5a9534d5eff35904cfda81dbf10da6b745fa590b90fea14caacdbafe",
                       "size":  15872
                   },
                   {
