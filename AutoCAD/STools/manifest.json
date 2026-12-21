@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.21.030231",
+    "version":  "2026.12.21.142524",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -125,6 +125,26 @@
                       "path":  "Icons/GES_DETAIL_32.png",
                       "sha256":  "7a460ee8e85f234b32a51c446d72786e2369d7a6578cc9a1135326023dbd5588",
                       "size":  641
+                  },
+                  {
+                      "path":  "Icons/GES_DETPREVIEW_16.png",
+                      "sha256":  "f19d0bb8c1b5276b952bb130d7c2fc4fb98078e7584f46d91861d5fb1f3c4a8e",
+                      "size":  690
+                  },
+                  {
+                      "path":  "Icons/GES_DETPREVIEW_32.png",
+                      "sha256":  "e1c71401dc8068b4893422b5f8c8603cafd1c9dfb154151ed29450f831b8d67c",
+                      "size":  1593
+                  },
+                  {
+                      "path":  "Icons/GES_DETPREVIEW_ON_16.png",
+                      "sha256":  "9ed1a8b8e8584f77e8082af0ac3bca82676e40a0a4bc6858b1ae37316acc3160",
+                      "size":  686
+                  },
+                  {
+                      "path":  "Icons/GES_DETPREVIEW_ON_32.png",
+                      "sha256":  "e01a708d1aa02097c4a5aa9a7d598bf9cfb8526de4f88383f89343bf0aac84d4",
+                      "size":  1473
                   },
                   {
                       "path":  "Icons/GES_DIMCABLE_16.png",
@@ -408,12 +428,12 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "4cc1e87581221484af8232749f8da056ae74787cd4cd427652bd15465cf38bb3",
-                      "size":  1749504
+                      "sha256":  "e7b872e4efe41d137db90355250411a0223223e5731fbc37dec72b1c8546f06d",
+                      "size":  1839616
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "f0b0216dce3affaeb75b7d5090b28160298c7a85d49840b18a06a7c58157e573",
+                      "sha256":  "fe186e56ef271a7421a65970c96d8bd34eb810e3b43c42581d571c2f65e01e0b",
                       "size":  15872
                   },
                   {
