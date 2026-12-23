@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.23.001327",
+    "version":  "2026.12.23.093539",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -105,6 +105,16 @@
                       "path":  "Icons/GES_CAA_32.png",
                       "sha256":  "2ad98f1e536d25c0fa60209b17abb566df4f385a76000dfe5a0e9a7db57c9e7c",
                       "size":  273
+                  },
+                  {
+                      "path":  "Icons/GES_CAISSON_16.png",
+                      "sha256":  "00cc5a83f0b632251235e72845e651a18408f3d00dd7bc86f67f7ae0405aa36f",
+                      "size":  553
+                  },
+                  {
+                      "path":  "Icons/GES_CAISSON_32.png",
+                      "sha256":  "cbab6fb41c4aa2d61dfcb1f61eebec5218b270ca66a97ce02cfa83c686f737f5",
+                      "size":  1093
                   },
                   {
                       "path":  "Icons/GES_CATTO_16.png",
@@ -278,13 +288,13 @@
                   },
                   {
                       "path":  "Icons/GES_REBAR2_16.png",
-                      "sha256":  "e83a7c401d8c899a83b52d13be047778f0ee672a8fe5efd69f69c3a3e95b4939",
-                      "size":  112
+                      "sha256":  "71f6eb8bd015594fa4480a328b5b3c1dfc4d7a90dde441ceffebae64c48255e3",
+                      "size":  424
                   },
                   {
                       "path":  "Icons/GES_REBAR2_32.png",
-                      "sha256":  "3113f27ae519ef57f71d0b09f51f1135c658342765c49c9b950f5e5d4ef72ab2",
-                      "size":  155
+                      "sha256":  "38237d3cd601f65137a98f00382f3c4f09f966793ac4ab6dec1a12086686f7b8",
+                      "size":  836
                   },
                   {
                       "path":  "Icons/GES_REBAR3_16.png",
@@ -438,17 +448,17 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "1b6a6ae7578559624e77fcd36267fb000884eb43cde2401bf31581c6a07c9fad",
-                      "size":  1961472
+                      "sha256":  "fed06abcbedea6a17350b60a28de848d072ad00c3dfddba3cd624fa2eeaa0ad3",
+                      "size":  2121216
                   },
                   {
                       "path":  "SToolsAecWorker.dll",
-                      "sha256":  "8dc85d973b0343ae78a0e72d1554e1f49bf1a1ab9590089ae319261f20330471",
+                      "sha256":  "f32ee9c7affba9638a0b782bc8393bb5ca6d9c250f47811696918dc81b77ee3e",
                       "size":  30208
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "cc6e4a862a3c6eb127466d63c49e6dee343c04487b1382a250bafae8c957c867",
+                      "sha256":  "d1bd59f6365327b811ef2f442939b1935bd306f018193a8827548186783992e2",
                       "size":  22528
                   },
                   {
