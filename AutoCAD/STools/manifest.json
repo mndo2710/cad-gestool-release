@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.23.093539",
+    "version":  "2026.12.28.003312",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -448,17 +448,17 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "418f911f24d869a7b15894ad2d73427051b5e46bd78077aaa16fa85f0e3fe201",
-                      "size":  2121216
+                      "sha256":  "579f15566a13f0d626555ab34d90f83f312b1717be44729c9a6619a4d5b331d1",
+                      "size":  2267648
                   },
                   {
                       "path":  "SToolsAecWorker.dll",
-                      "sha256":  "f32ee9c7affba9638a0b782bc8393bb5ca6d9c250f47811696918dc81b77ee3e",
-                      "size":  30208
+                      "sha256":  "8fcc767c84031dbe9b72a8e05c5a8bb814b4bdfcb2660d234db39bf5163018e3",
+                      "size":  30720
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "b9b7af63c4598ade08c56b28abec38c60840256410d11f4d49b79c8267cee3be",
+                      "sha256":  "64170c1cf5d93b7281d21262ef50292b9fccd2d93336448fa2d07931341721a6",
                       "size":  22528
                   },
                   {
@@ -493,8 +493,8 @@
                   },
                   {
                       "path":  "Templates/simpson_catalog.json",
-                      "sha256":  "77038613b5291f26f9f895ae9e9caf903b4832bc120a355c453879685f3930ed",
-                      "size":  116835
+                      "sha256":  "1765aed76a0b5a4a19ae34ad53fa99d378c8f36a1db95c5a3a6698f6884f2826",
+                      "size":  293229
                   },
                   {
                       "path":  "Templates/Simpson_CFS.dwg",
@@ -508,13 +508,13 @@
                   },
                   {
                       "path":  "Templates/Simpson_Connectors.dwg",
-                      "sha256":  "3c2b056e34155ea60bae63ec11151136e31ae49c1cba3406b06b68d8d996a471",
-                      "size":  1661911
+                      "sha256":  "b5d1c349e023da8ca3f6855a76b3925bd07777b84f4e06a05e357f4a956143a9",
+                      "size":  7624907
                   },
                   {
                       "path":  "Templates/simpson_previews.json",
-                      "sha256":  "837fbc3b3b2102c23ec33b53d4192c8c29eb4e72d800127d33684c03ec30ef41",
-                      "size":  3044206
+                      "sha256":  "33f8df1ba97e8e0d2639e87345d134b80de2a250278da1c90b9ab91f93085130",
+                      "size":  13916058
                   }
               ]
 }
