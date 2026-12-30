@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.30.060213",
+    "version":  "2026.12.30.090358",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -448,17 +448,17 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "5f7c90d8407e2363dad69b295d3854b8d93e74f01f8c854fba687c316da51fd2",
-                      "size":  2299392
+                      "sha256":  "f04920195f816b64f08de8c8d963df42f56cd3504d7f69eb5ecbdf0b790c252f",
+                      "size":  2308096
                   },
                   {
                       "path":  "SToolsAecWorker.dll",
-                      "sha256":  "dbbee9ffe36fdc028bd354f398c50caf89d88468279ff78650694ea85df03835",
+                      "sha256":  "5639cd585eedd5ee20cb73627e7b3ddf837a305f6014b71a250f81f4a5753181",
                       "size":  30720
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "37d3490687f4a37e40462690bb3f18ad7d8ced0e228b0344c88cea40d7afaef9",
+                      "sha256":  "9dd25a462b1a19e02cff23b041153c3a049e3857c3a009fd2465a784d784fd63",
                       "size":  22528
                   },
                   {
@@ -468,8 +468,8 @@
                   },
                   {
                       "path":  "Templates/Detail_Template.dwg",
-                      "sha256":  "b4f55fce31933d6780f6fe3a27c72a0088dd26e5cedc5bbcef1e6c79335939a9",
-                      "size":  5400570
+                      "sha256":  "b956dd0543ffdbb7266cbc0c4b0ffbaeb09286b92ac387c55aed2f63d5a5ead7",
+                      "size":  5405906
                   },
                   {
                       "path":  "Templates/GT_Template.dwg",
