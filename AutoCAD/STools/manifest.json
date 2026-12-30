@@ -1,5 +1,5 @@
 {
-    "version":  "2026.12.28.091336",
+    "version":  "2026.12.30.060213",
     "files":  [
                   {
                       "path":  "acaddoc.lsp",
@@ -448,17 +448,17 @@
                   },
                   {
                       "path":  "STools.dll",
-                      "sha256":  "9a1e085f5d1d585ea2c56befdc8548a8ce7bf2efd9aa94d27991c5da3bc8f053",
-                      "size":  2284032
+                      "sha256":  "5f7c90d8407e2363dad69b295d3854b8d93e74f01f8c854fba687c316da51fd2",
+                      "size":  2299392
                   },
                   {
                       "path":  "SToolsAecWorker.dll",
-                      "sha256":  "d1670b65373fc4755ba7a97c5f60fb42df71bf8cb971d51570b67a7562d1e55c",
+                      "sha256":  "dbbee9ffe36fdc028bd354f398c50caf89d88468279ff78650694ea85df03835",
                       "size":  30720
                   },
                   {
                       "path":  "SToolsLoader.dll",
-                      "sha256":  "78d4ff3a841cd23d03ccbc65a50dec88b15073e03245d6bb498b55a2500f4506",
+                      "sha256":  "37d3490687f4a37e40462690bb3f18ad7d8ced0e228b0344c88cea40d7afaef9",
                       "size":  22528
                   },
                   {
